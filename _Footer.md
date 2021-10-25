@@ -16,7 +16,7 @@ The CAS plugin is taken from https://github.com/devinsolutions/osTicket-plugins
 
 To build it:
 
-`sudo  apt-get install php-cli \  
+`sudo  apt-get install php-cli <br>  
  sudo apt-get install php-curl
  cd plugins
  php -dphar.readonly=0 make.php build ./auth-cas`

@@ -21,6 +21,6 @@ To build it:
 `cd plugins`  <br>
 `php -dphar.readonly=0 make.php build ./auth-cas`  <br>
 
-** CAS Plugin documentation ***
+**CAS Plugin documentation***
 
 http://kevinoconnor7.github.io/code/2015/03/29/jasig-cas-for-osticket/

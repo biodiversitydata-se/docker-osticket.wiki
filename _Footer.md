@@ -24,3 +24,5 @@ To build it:
 **CAS Plugin documentation**
 
 http://kevinoconnor7.github.io/code/2015/03/29/jasig-cas-for-osticket/
+
+https://github.com/kevinoconnor7/osTicket-auth-cas/
